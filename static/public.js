@@ -4,7 +4,7 @@
   'use strict';
   const root = document.querySelector('#main');
   const views = [...document.querySelectorAll('[data-view]')];
-  const labels = {panoramica: 'Panoramica', briefing: 'Briefing AI', calendario: 'Calendario', grafici: 'Grafici', mondo: 'Il mondo', notizie: 'Comunicati ufficiali'};
+  const labels = {panoramica: 'Panoramica', checklist: 'Checklist macro', briefing: 'Briefing AI', calendario: 'Calendario', grafici: 'Grafici', mondo: 'Il mondo', notizie: 'Comunicati ufficiali'};
   const sidebar = document.querySelector('#sidebar');
   const menu = document.querySelector('#menu-toggle');
   const search = document.querySelector('#event-filter');
